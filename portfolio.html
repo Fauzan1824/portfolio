@@ -3,64 +3,74 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fauzan Ahmad Choiry — Portofolio</title>
+  <title>Fauzan Ahmad Choiry — Software & Cloud Engineering Portfolio</title>
+  <meta name="description" content="Portofolio profesional Fauzan Ahmad Choiry, mahasiswa S1 Informatika Universitas Telkom dengan fokus pada Full-Stack Development, Cloud Infrastructure, dan Systems Engineering." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #090d16;
-      color: #f1f5f9;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #0b0f19;
+      color: #e2e8f0;
     }
-    .glass {
-      background: rgba(15, 23, 42, 0.72);
-      backdrop-filter: blur(12px);
+    .card {
+      background: rgba(15, 23, 42, 0.7);
       border: 1px solid rgba(148, 163, 184, 0.14);
+      transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
     }
-    .project-card {
-      transition: transform 0.2s ease, border-color 0.2s ease;
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.45);
+      background: rgba(15, 23, 42, 0.92);
     }
-    .project-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(239, 68, 68, 0.55);
+    .nav-blur {
+      background: rgba(11, 15, 25, 0.82);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.1);
     }
   </style>
 </head>
-<body class="antialiased selection:bg-red-500/30 selection:text-red-200">
+<body class="antialiased selection:bg-sky-500/30 selection:text-sky-100">
 
   <!-- Navbar -->
-  <header class="sticky top-0 z-50 glass border-b border-slate-800/80">
-    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-      <a href="#hero" class="text-lg font-extrabold tracking-tight text-white">
-        Fauzan<span class="text-red-500">.</span>
+  <header class="sticky top-0 z-50 nav-blur">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#hero" class="text-sm font-bold tracking-wide text-white uppercase">
+        Fauzan A. Choiry<span class="text-sky-400">.</span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
-        <a href="#tentang" class="hover:text-white transition">Tentang</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-400">
+        <a href="#tentang" class="hover:text-white transition">Profil</a>
         <a href="#keahlian" class="hover:text-white transition">Keahlian</a>
         <a href="#proyek" class="hover:text-white transition">Proyek</a>
         <a href="#pendidikan" class="hover:text-white transition">Pendidikan</a>
         <a href="#kontak" class="hover:text-white transition">Kontak</a>
       </nav>
 
-      <a href="https://github.com/Fauzan1824" target="_blank" rel="noopener noreferrer"
-         class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-white border border-slate-700 transition">
-        GitHub
-      </a>
+      <div class="hidden md:flex items-center gap-3">
+        <a href="https://github.com/Fauzan1824" target="_blank" rel="noopener noreferrer"
+           class="px-4 py-1.5 rounded-lg text-xs font-semibold text-slate-200 border border-slate-700 hover:border-slate-500 hover:text-white transition">
+          GitHub
+        </a>
+        <a href="#kontak"
+           class="px-4 py-1.5 rounded-lg text-xs font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 transition">
+          Hubungi Saya
+        </a>
+      </div>
 
       <!-- Mobile Menu Button -->
       <button id="menu-btn" class="md:hidden p-2 rounded-lg text-slate-300 hover:bg-slate-800" aria-label="Buka Menu">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
         </svg>
       </button>
     </div>
 
     <!-- Mobile Menu -->
-    <div id="mobile-menu" class="hidden md:hidden px-5 pb-4 space-y-2 border-t border-slate-800 bg-[#0b1120]">
-      <a href="#tentang" class="block py-2 text-sm text-slate-300 hover:text-white">Tentang</a>
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2 border-t border-slate-800 bg-[#0b0f19]">
+      <a href="#tentang" class="block py-2 text-sm text-slate-300 hover:text-white">Profil</a>
       <a href="#keahlian" class="block py-2 text-sm text-slate-300 hover:text-white">Keahlian</a>
       <a href="#proyek" class="block py-2 text-sm text-slate-300 hover:text-white">Proyek</a>
       <a href="#pendidikan" class="block py-2 text-sm text-slate-300 hover:text-white">Pendidikan</a>
@@ -69,98 +79,140 @@
   </header>
 
   <!-- Hero Section -->
-  <section id="hero" class="relative overflow-hidden py-24 md:py-32 px-5">
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(239,68,68,0.14),transparent_42%),radial-gradient(circle_at_bottom_left,rgba(59,130,246,0.14),transparent_45%)] pointer-events-none"></div>
-    <div class="max-w-4xl mx-auto relative z-10 text-center md:text-left">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/10 border border-red-500/25 text-red-400 text-xs font-semibold mb-6">
-        <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
-        S1 Informatika • Universitas Telkom
+  <section id="hero" class="relative overflow-hidden py-24 md:py-32 px-6">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(56,189,248,0.12),transparent_50%),radial-gradient(ellipse_at_bottom_left,rgba(16,185,129,0.08),transparent_50%)] pointer-events-none"></div>
+    <div class="max-w-5xl mx-auto relative z-10">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-medium mb-6">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Open to Internship Opportunities • 2026
       </div>
 
-      <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white leading-tight">
+      <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
         Fauzan Ahmad Choiry
       </h1>
-      <p class="mt-3 text-xl md:text-2xl font-semibold text-blue-400">
-        Informatics Student &amp; Full-Stack Developer
+      <p class="mt-4 text-xl md:text-2xl font-medium text-sky-400">
+        Informatics Student — Full-Stack &amp; Cloud Engineering
       </p>
-      <p class="mt-5 text-slate-400 text-base md:text-lg max-w-2xl leading-relaxed mx-auto md:mx-0">
-        Berfokus pada pengembangan aplikasi web full-stack, arsitektur cloud computing (AWS &amp; Docker),
-        struktur data sistem, serta pengujian keamanan aplikasi.
+      <p class="mt-5 text-slate-400 text-base md:text-lg max-w-2xl leading-relaxed">
+        Mahasiswa S1 Informatika di Universitas Telkom yang berfokus membangun aplikasi web yang terukur,
+        infrastruktur cloud berbasis Docker dan AWS, serta sistem perangkat lunak yang aman dan terstruktur.
       </p>
 
-      <div class="mt-8 flex flex-wrap items-center justify-center md:justify-start gap-4">
+      <div class="mt-9 flex flex-wrap items-center gap-4">
         <a href="#proyek"
-           class="px-6 py-3 rounded-xl bg-red-600 hover:bg-red-500 text-white text-sm font-semibold shadow-lg shadow-red-600/20 transition">
-          Lihat Proyek
+           class="px-6 py-3 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 text-sm font-semibold transition">
+          Lihat Proyek Unggulan
         </a>
         <a href="https://github.com/Fauzan1824" target="_blank" rel="noopener noreferrer"
-           class="px-6 py-3 rounded-xl glass hover:bg-slate-800/80 text-white text-sm font-semibold transition">
-          Kunjungi GitHub →
+           class="px-6 py-3 rounded-lg bg-slate-900 border border-slate-700 hover:border-slate-500 text-white text-sm font-semibold transition">
+          Profil GitHub ↗
         </a>
+      </div>
+
+      <!-- Quick Highlights -->
+      <div class="mt-14 pt-8 border-t border-slate-800/80 grid grid-cols-2 md:grid-cols-4 gap-6 text-left">
+        <div>
+          <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Pendidikan</p>
+          <p class="mt-1 text-sm font-semibold text-white">S1 Informatika</p>
+          <p class="text-xs text-slate-400">Universitas Telkom</p>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Lokasi</p>
+          <p class="mt-1 text-sm font-semibold text-white">Bandung, Jawa Barat</p>
+          <p class="text-xs text-slate-400">Onsite / Hybrid / Remote</p>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Fokus Utama</p>
+          <p class="mt-1 text-sm font-semibold text-white">Backend &amp; Cloud</p>
+          <p class="text-xs text-slate-400">Laravel, Flask, Docker, AWS</p>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Ketersediaan</p>
+          <p class="mt-1 text-sm font-semibold text-emerald-400">Siap Magang</p>
+          <p class="text-xs text-slate-400">Software / Cloud / DevOps</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Tentang -->
-  <section id="tentang" class="py-16 px-5 border-t border-slate-800/70">
-    <div class="max-w-6xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-bold text-white mb-6">Tentang Saya</h2>
-      <div class="glass rounded-2xl p-6 md:p-8 text-slate-300 leading-relaxed space-y-4">
-        <p>
-          Saya adalah mahasiswa S1 Informatika di Fakultas Informatika, Universitas Telkom (Bandung).
-          Selama perkuliahan dan berbagai proyek kelompok maupun individu, saya terbiasa membangun sistem
-          backend dan aplikasi web menggunakan Python (Flask), PHP (Laravel), Go, serta C++ untuk kebutuhan
-          struktur data dan sistem performa tinggi.
-        </p>
-        <p>
-          Saya juga aktif mendalami kontainerisasi menggunakan Docker dan Docker Compose, deployment multi-instance
-          di AWS (EC2, Application Load Balancer, Auto Scaling), serta perancangan diagram arsitektur perangkat lunak.
-        </p>
+  <!-- Tentang / Profil -->
+  <section id="tentang" class="py-20 px-6 border-t border-slate-800/70">
+    <div class="max-w-5xl mx-auto">
+      <div class="grid md:grid-cols-12 gap-8 items-start">
+        <div class="md:col-span-4">
+          <p class="text-xs font-bold uppercase tracking-widest text-sky-400 mb-2">Profil</p>
+          <h2 class="text-2xl md:text-3xl font-bold text-white tracking-tight">Ringkasan Profesional</h2>
+        </div>
+        <div class="md:col-span-8 space-y-4 text-slate-300 text-sm md:text-base leading-relaxed">
+          <p>
+            Saya adalah mahasiswa S1 Informatika di Fakultas Informatika, Universitas Telkom (Angkatan 2024).
+            Memiliki pengalaman praktis dalam merancang dan mengembangkan aplikasi web full-stack mulai dari
+            perancangan basis data relasional, pembuatan API/backend dengan Python (Flask) dan PHP (Laravel),
+            hingga implementasi sistem CLI berbasis struktur data kompleks dengan C++ dan Go.
+          </p>
+          <p>
+            Di sisi infrastruktur, saya terbiasa melakukan kontainerisasi aplikasi menggunakan Docker dan Docker Compose,
+            menerapkan arsitektur multi-instance di AWS (EC2, Application Load Balancer, Auto Scaling Group),
+            serta melakukan pengujian keamanan aplikasi web (OWASP / CSRF). Terbiasa bekerja secara kolaboratif dalam tim
+            dengan Git/GitHub dan dokumentasi UML yang terstruktur.
+          </p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Keahlian -->
-  <section id="keahlian" class="py-16 px-5 border-t border-slate-800/70">
-    <div class="max-w-6xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-bold text-white mb-8">Keahlian &amp; Tech Stack</h2>
+  <section id="keahlian" class="py-20 px-6 border-t border-slate-800/70">
+    <div class="max-w-5xl mx-auto">
+      <p class="text-xs font-bold uppercase tracking-widest text-sky-400 mb-2">Kompetensi Teknis</p>
+      <h2 class="text-2xl md:text-3xl font-bold text-white tracking-tight mb-10">Keahlian &amp; Tech Stack</h2>
+
       <div class="grid md:grid-cols-3 gap-6">
-        <div class="glass rounded-2xl p-6">
-          <h3 class="text-sm font-bold uppercase tracking-wider text-red-400 mb-4">Bahasa &amp; Framework</h3>
+        <div class="card rounded-xl p-6">
+          <h3 class="text-sm font-bold text-white mb-4 flex items-center gap-2">
+            <span class="w-1.5 h-4 rounded-full bg-sky-400"></span>
+            Bahasa &amp; Framework
+          </h3>
           <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">Go (Golang)</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">Python (Flask)</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">PHP (Laravel)</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">C++</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">Java</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">JavaScript</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">HTML / Tailwind CSS</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">PHP (Laravel)</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">Python (Flask)</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">Go (Golang)</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">C++</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">Java</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">JavaScript</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">HTML / Tailwind CSS</span>
           </div>
         </div>
 
-        <div class="glass rounded-2xl p-6">
-          <h3 class="text-sm font-bold uppercase tracking-wider text-blue-400 mb-4">Cloud &amp; DevOps</h3>
+        <div class="card rounded-xl p-6">
+          <h3 class="text-sm font-bold text-white mb-4 flex items-center gap-2">
+            <span class="w-1.5 h-4 rounded-full bg-emerald-400"></span>
+            Cloud &amp; DevOps
+          </h3>
           <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">Docker</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">Docker Compose</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">AWS EC2</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">Application Load Balancer</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">Auto Scaling Group</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">Vercel</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">Git &amp; GitHub</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">Docker</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">Docker Compose</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">AWS EC2</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">Load Balancer (ALB)</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">Auto Scaling Group</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">Vercel</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">Git &amp; GitHub</span>
           </div>
         </div>
 
-        <div class="glass rounded-2xl p-6">
-          <h3 class="text-sm font-bold uppercase tracking-wider text-emerald-400 mb-4">Database &amp; Tools</h3>
+        <div class="card rounded-xl p-6">
+          <h3 class="text-sm font-bold text-white mb-4 flex items-center gap-2">
+            <span class="w-1.5 h-4 rounded-full bg-indigo-400"></span>
+            Database, Security &amp; Tools
+          </h3>
           <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">MySQL / MariaDB</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">Wireshark</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">Cisco Packet Tracer</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">VirtualBox</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">draw.io</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">Mermaid</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-medium">VS Code</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">MySQL / MariaDB</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">OWASP / CSRF</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">Wireshark</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">Cisco Packet Tracer</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">VirtualBox</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">draw.io / Mermaid</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/80 text-slate-200 text-xs font-medium border border-slate-700/60">VS Code</span>
           </div>
         </div>
       </div>
@@ -168,116 +220,132 @@
   </section>
 
   <!-- Proyek -->
-  <section id="proyek" class="py-16 px-5 border-t border-slate-800/70">
-    <div class="max-w-6xl mx-auto">
-      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8">
-        <h2 class="text-2xl md:text-3xl font-bold text-white">Proyek Unggulan</h2>
+  <section id="proyek" class="py-20 px-6 border-t border-slate-800/70">
+    <div class="max-w-5xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-sky-400 mb-2">Pengalaman Proyek</p>
+          <h2 class="text-2xl md:text-3xl font-bold text-white tracking-tight">Proyek Unggulan</h2>
+        </div>
+
         <div class="flex flex-wrap gap-2" id="filter-buttons">
-          <button data-filter="all" class="filter-btn px-4 py-1.5 rounded-lg text-xs font-semibold bg-red-600 text-white transition">Semua</button>
-          <button data-filter="web-cloud" class="filter-btn px-4 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:text-white transition">Web &amp; Cloud</button>
-          <button data-filter="sistem" class="filter-btn px-4 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:text-white transition">Sistem &amp; Keamanan</button>
-          <button data-filter="manajemen" class="filter-btn px-4 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:text-white transition">Manajemen</button>
+          <button data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-sky-500 text-slate-950 transition">Semua</button>
+          <button data-filter="web-cloud" class="filter-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-slate-800 text-slate-300 hover:text-white transition">Web &amp; Cloud</button>
+          <button data-filter="sistem" class="filter-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-slate-800 text-slate-300 hover:text-white transition">Sistem &amp; Keamanan</button>
+          <button data-filter="manajemen" class="filter-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-slate-800 text-slate-300 hover:text-white transition">Manajemen</button>
         </div>
       </div>
 
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-grid">
+      <div class="grid md:grid-cols-2 gap-6" id="projects-grid">
         <!-- Card 1 -->
-        <article class="project-card glass rounded-2xl p-6 flex flex-col justify-between" data-category="web-cloud">
+        <article class="project-card card rounded-xl p-6 flex flex-col justify-between" data-category="web-cloud">
           <div>
-            <span class="text-[11px] font-bold uppercase tracking-wider text-blue-400">Web &amp; Cloud</span>
-            <h3 class="mt-2 text-lg font-bold text-white">CeLOE LMS (IMPAL)</h3>
-            <p class="mt-2 text-sm text-slate-400 leading-relaxed">
-              Learning Management System berbasis Laravel dan MariaDB yang dikontainerisasi penuh menggunakan Docker Compose, lengkap dengan manajemen peran akun dan migrasi basis data.
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-sky-400">Web &amp; Cloud</span>
+              <a href="https://lms.aselaboratory.com/dashboard" target="_blank" rel="noopener noreferrer"
+                 class="text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition">Live Demo ↗</a>
+            </div>
+            <h3 class="text-lg font-bold text-white">CeLOE LMS — Learning Management System</h3>
+            <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+              Mengembangkan sistem manajemen pembelajaran berbasis Laravel dan MariaDB yang dikontainerisasi penuh dengan Docker Compose. Mendukung manajemen peran (Mahasiswa, Dosen, Administrator), migrasi basis data, serta antarmuka terintegrasi.
             </p>
           </div>
-          <div class="mt-5 flex items-center justify-between gap-2">
-            <div class="flex flex-wrap gap-2">
-              <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">Laravel</span>
-              <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">MariaDB</span>
-              <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">Docker</span>
-            </div>
-            <a href="https://lms.aselaboratory.com/dashboard" target="_blank" rel="noopener noreferrer"
-               class="text-xs font-semibold text-red-400 hover:text-red-300">Live ↗</a>
+          <div class="mt-5 pt-4 border-t border-slate-800/80 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">Laravel</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">MariaDB</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">Docker Compose</span>
           </div>
         </article>
 
         <!-- Card 2 -->
-        <article class="project-card glass rounded-2xl p-6 flex flex-col justify-between" data-category="web-cloud">
+        <article class="project-card card rounded-xl p-6 flex flex-col justify-between" data-category="web-cloud">
           <div>
-            <span class="text-[11px] font-bold uppercase tracking-wider text-blue-400">Web &amp; Cloud</span>
-            <h3 class="mt-2 text-lg font-bold text-white">PemWisata Web App</h3>
-            <p class="mt-2 text-sm text-slate-400 leading-relaxed">
-              Aplikasi web HTTP full-stack bertema pariwisata yang dibangun dengan Python Flask dan HTML, dilengkapi alur registrasi serta deployment publik di Vercel.
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-sky-400">Web &amp; Cloud</span>
+              <a href="https://pemwisata-mieayamjabrig.vercel.app" target="_blank" rel="noopener noreferrer"
+                 class="text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition">Live Demo ↗</a>
+            </div>
+            <h3 class="text-lg font-bold text-white">PemWisata — Full-Stack Web App</h3>
+            <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+              Aplikasi web HTTP full-stack bertema pariwisata yang dibangun menggunakan Python Flask dan HTML, mencakup alur registrasi pengguna, pengelolaan rute server, serta deployment produksi di Vercel.
             </p>
           </div>
-          <div class="mt-5 flex items-center justify-between gap-2">
-            <div class="flex flex-wrap gap-2">
-              <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">Flask</span>
-              <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">Vercel</span>
-            </div>
-            <a href="https://pemwisata-mieayamjabrig.vercel.app" target="_blank" rel="noopener noreferrer"
-               class="text-xs font-semibold text-red-400 hover:text-red-300">Live ↗</a>
+          <div class="mt-5 pt-4 border-t border-slate-800/80 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">Python Flask</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">REST / HTTP</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">Vercel</span>
           </div>
         </article>
 
         <!-- Card 3 -->
-        <article class="project-card glass rounded-2xl p-6 flex flex-col justify-between" data-category="sistem">
+        <article class="project-card card rounded-xl p-6 flex flex-col justify-between" data-category="web-cloud">
           <div>
-            <span class="text-[11px] font-bold uppercase tracking-wider text-red-400">Sistem &amp; Keamanan</span>
-            <h3 class="mt-2 text-lg font-bold text-white">Tubes-STD-Rental (Rental.in)</h3>
-            <p class="mt-2 text-sm text-slate-400 leading-relaxed">
-              Sistem manajemen sewa kendaraan berbasis CLI dalam bahasa C++ yang menggabungkan struktur data Multi-Linked List (MLL) dan Binary Search Tree (BST).
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-sky-400">Cloud Infrastructure</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">AWS Multi-Instance Web Deployment</h3>
+            <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+              Merancang dan mengonfigurasi arsitektur web server high-availability di AWS EC2 menggunakan Application Load Balancer (ALB), Launch Templates, dan Auto Scaling Groups untuk menjaga skalabilitas beban trafik.
             </p>
           </div>
-          <div class="mt-5 flex flex-wrap gap-2">
-            <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">C++</span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">MLL &amp; BST</span>
+          <div class="mt-5 pt-4 border-t border-slate-800/80 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">AWS EC2</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">ALB</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">Auto Scaling</span>
           </div>
         </article>
 
         <!-- Card 4 -->
-        <article class="project-card glass rounded-2xl p-6 flex flex-col justify-between" data-category="web-cloud">
+        <article class="project-card card rounded-xl p-6 flex flex-col justify-between" data-category="sistem">
           <div>
-            <span class="text-[11px] font-bold uppercase tracking-wider text-blue-400">Web &amp; Cloud</span>
-            <h3 class="mt-2 text-lg font-bold text-white">AWS Multi-Instance Deployment</h3>
-            <p class="mt-2 text-sm text-slate-400 leading-relaxed">
-              Implementasi arsitektur server web multi-instance di AWS EC2 menggunakan Application Load Balancer (ALB), Launch Templates, dan Auto Scaling Groups.
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-indigo-400">Sistem &amp; Struktur Data</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Rental.in — Vehicle Rental CLI System</h3>
+            <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+              Sistem manajemen penyewaan kendaraan berbasis CLI dalam bahasa C++ yang mengintegrasikan struktur data Multi-Linked List (MLL) dan Binary Search Tree (BST) untuk pencarian dan relasi data yang efisien.
             </p>
           </div>
-          <div class="mt-5 flex flex-wrap gap-2">
-            <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">AWS EC2</span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">ALB</span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">ASG</span>
+          <div class="mt-5 pt-4 border-t border-slate-800/80 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">C++</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">Multi-Linked List</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">BST</span>
           </div>
         </article>
 
         <!-- Card 5 -->
-        <article class="project-card glass rounded-2xl p-6 flex flex-col justify-between" data-category="sistem">
+        <article class="project-card card rounded-xl p-6 flex flex-col justify-between" data-category="sistem">
           <div>
-            <span class="text-[11px] font-bold uppercase tracking-wider text-red-400">Sistem &amp; Keamanan</span>
-            <h3 class="mt-2 text-lg font-bold text-white">DVWA CSRF Security Lab</h3>
-            <p class="mt-2 text-sm text-slate-400 leading-relaxed">
-              Pengujian keamanan aplikasi lokal berbasis Docker pada DVWA untuk menganalisis eksploitasi dan mitigasi kerentanan Cross-Site Request Forgery (CSRF).
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-indigo-400">Application Security</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">DVWA CSRF Vulnerability &amp; Mitigation Lab</h3>
+            <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+              Melaksanakan pengujian keamanan aplikasi web lokal berbasis Docker pada DVWA untuk menganalisis eksploitasi Cross-Site Request Forgery (CSRF) serta menerapkan mekanisme mitigasi berbasis token.
             </p>
           </div>
-          <div class="mt-5 flex flex-wrap gap-2">
-            <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">Docker</span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">OWASP / CSRF</span>
+          <div class="mt-5 pt-4 border-t border-slate-800/80 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">Docker</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">OWASP</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">CSRF Mitigation</span>
           </div>
         </article>
 
         <!-- Card 6 -->
-        <article class="project-card glass rounded-2xl p-6 flex flex-col justify-between" data-category="manajemen">
+        <article class="project-card card rounded-xl p-6 flex flex-col justify-between" data-category="manajemen">
           <div>
-            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Manajemen</span>
-            <h3 class="mt-2 text-lg font-bold text-white">SIM-KARS (Project Charter &amp; PMP)</h3>
-            <p class="mt-2 text-sm text-slate-400 leading-relaxed">
-              Perancangan dokumen Project Charter dan Project Management Plan (PMP) untuk Sistem Informasi Manajemen Rumah Sakit berbasis AI.
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-emerald-400">Project Management</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">SIM-KARS — Project Charter &amp; PMP</h3>
+            <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+              Menyusun dokumen Project Charter dan Project Management Plan (PMP) secara komprehensif untuk perancangan Sistem Informasi Manajemen Rumah Sakit berbasis AI, meliputi ruang lingkup, jadwal, dan mitigasi risiko.
             </p>
           </div>
-          <div class="mt-5 flex flex-wrap gap-2">
-            <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">Project Management</span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-800/90 text-[11px] text-slate-300">PMP</span>
+          <div class="mt-5 pt-4 border-t border-slate-800/80 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">Project Charter</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">PMP</span>
+            <span class="px-2.5 py-1 rounded bg-slate-800/90 text-[11px] text-slate-300">System Analysis</span>
           </div>
         </article>
       </div>
@@ -285,30 +353,32 @@
   </section>
 
   <!-- Pendidikan & Program -->
-  <section id="pendidikan" class="py-16 px-5 border-t border-slate-800/70">
-    <div class="max-w-6xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-bold text-white mb-8">Pendidikan &amp; Program</h2>
+  <section id="pendidikan" class="py-20 px-6 border-t border-slate-800/70">
+    <div class="max-w-5xl mx-auto">
+      <p class="text-xs font-bold uppercase tracking-widest text-sky-400 mb-2">Latar Belakang</p>
+      <h2 class="text-2xl md:text-3xl font-bold text-white tracking-tight mb-10">Pendidikan &amp; Program Pelatihan</h2>
+
       <div class="space-y-4">
-        <div class="glass rounded-2xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+        <div class="card rounded-xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
           <div>
-            <h3 class="text-lg font-bold text-white">S1 Informatika — Universitas Telkom</h3>
-            <p class="text-sm text-slate-400">Fakultas Informatika, Bandung</p>
+            <h3 class="text-base md:text-lg font-bold text-white">S1 Informatika — Universitas Telkom</h3>
+            <p class="text-sm text-slate-400">Fakultas Informatika, Bandung, Jawa Barat</p>
           </div>
-          <span class="text-xs font-semibold text-blue-400">2024 — Sekarang</span>
+          <span class="text-xs font-semibold text-sky-400">2024 — Sekarang</span>
         </div>
 
-        <div class="glass rounded-2xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+        <div class="card rounded-xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
           <div>
-            <h3 class="text-lg font-bold text-white">Google Career Certificates x Telkom University (GCCxTUNC)</h3>
-            <p class="text-sm text-slate-400">Peserta Batch 5 &amp; 6</p>
+            <h3 class="text-base md:text-lg font-bold text-white">Google Career Certificates x Telkom University (GCCxTUNC)</h3>
+            <p class="text-sm text-slate-400">Peserta Terpilih Batch 5 &amp; 6</p>
           </div>
           <span class="text-xs font-semibold text-slate-400">2026</span>
         </div>
 
-        <div class="glass rounded-2xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+        <div class="card rounded-xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
           <div>
-            <h3 class="text-lg font-bold text-white">Digital Talent Scholarship (Digitalent Komdigi)</h3>
-            <p class="text-sm text-slate-400">Kementerian Komunikasi dan Digital</p>
+            <h3 class="text-base md:text-lg font-bold text-white">Digital Talent Scholarship (Digitalent Komdigi)</h3>
+            <p class="text-sm text-slate-400">Kementerian Komunikasi dan Digital Republik Indonesia</p>
           </div>
           <span class="text-xs font-semibold text-slate-400">2026</span>
         </div>
@@ -317,37 +387,39 @@
   </section>
 
   <!-- Kontak & Footer -->
-  <footer id="kontak" class="py-16 px-5 border-t border-slate-800/80">
-    <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-2xl md:text-3xl font-bold text-white">Mari Terhubung</h2>
-      <p class="mt-3 text-slate-400 text-sm md:text-base">
-        Tertarik berkolaborasi dalam proyek pengembangan web, cloud, atau diskusi teknis?
+  <footer id="kontak" class="py-20 px-6 border-t border-slate-800/80 bg-[#080c14]">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="text-xs font-bold uppercase tracking-widest text-sky-400 mb-2">Kontak</p>
+      <h2 class="text-2xl md:text-3xl font-bold text-white tracking-tight">Tertarik Bekerja Sama?</h2>
+      <p class="mt-3 text-slate-400 text-sm md:text-base leading-relaxed">
+        Saya terbuka untuk kesempatan magang (Software Engineering, Backend, atau Cloud/DevOps)
+        serta kolaborasi proyek teknis. Silakan hubungi saya melalui email atau GitHub.
       </p>
-      <div class="mt-6 flex flex-wrap justify-center gap-4">
-        <a href="https://github.com/Fauzan1824" target="_blank" rel="noopener noreferrer"
-           class="px-6 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold border border-slate-700 transition">
-          GitHub: Fauzan1824
-        </a>
+
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
         <a href="mailto:emailkamu@example.com"
-           class="px-6 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white text-sm font-semibold transition">
+           class="px-6 py-2.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 text-sm font-semibold transition">
           Kirim Email
         </a>
+        <a href="https://github.com/Fauzan1824" target="_blank" rel="noopener noreferrer"
+           class="px-6 py-2.5 rounded-lg bg-slate-900 border border-slate-700 hover:border-slate-500 text-white text-sm font-semibold transition">
+          GitHub: Fauzan1824
+        </a>
       </div>
-      <p class="mt-10 text-xs text-slate-500">
-        © 2026 Fauzan Ahmad Choiry. Dibangun dengan HTML, Tailwind CSS &amp; siap di-deploy di Vercel.
+
+      <p class="mt-12 text-xs text-slate-500">
+        © 2026 Fauzan Ahmad Choiry.
       </p>
     </div>
   </footer>
 
   <script>
-    // Mobile menu toggle
     const menuBtn = document.getElementById('menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     menuBtn.addEventListener('click', () => {
       mobileMenu.classList.toggle('hidden');
     });
 
-    // Project filter
     const filterButtons = document.querySelectorAll('.filter-btn');
     const projectCards = document.querySelectorAll('.project-card');
 
@@ -356,10 +428,10 @@
         const filter = btn.dataset.filter;
 
         filterButtons.forEach((b) => {
-          b.classList.remove('bg-red-600', 'text-white');
+          b.classList.remove('bg-sky-500', 'text-slate-950');
           b.classList.add('bg-slate-800', 'text-slate-300');
         });
-        btn.classList.add('bg-red-600', 'text-white');
+        btn.classList.add('bg-sky-500', 'text-slate-950');
         btn.classList.remove('bg-slate-800', 'text-slate-300');
 
         projectCards.forEach((card) => {
