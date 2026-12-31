@@ -25,6 +25,15 @@
       border-color: rgba(56, 189, 248, 0.45);
       background: rgba(15, 23, 42, 0.92);
     }
+    .cert-card {
+      background: rgba(11, 15, 25, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .cert-card:hover {
+      border-color: rgba(56, 189, 248, 0.45);
+      transform: translateY(-2px);
+    }
     .nav-blur {
       background: rgba(11, 15, 25, 0.82);
       backdrop-filter: blur(12px);
@@ -110,7 +119,7 @@
       </div>
 
       <!-- Quick Highlights -->
-      <div class="mt-14 pt-8 border-t border-slate-800/80 grid grid-cols-2 md:grid-cols-4 gap-6 text-left">
+      <div class="mt-14 pt-8 border-t border-slate-800/80 grid grid-cols-1 sm:grid-cols-3 gap-6 text-left">
         <div>
           <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Pendidikan</p>
           <p class="mt-1 text-sm font-semibold text-white">S1 Informatika</p>
@@ -125,11 +134,6 @@
           <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Fokus Utama</p>
           <p class="mt-1 text-sm font-semibold text-white">Backend &amp; Cloud</p>
           <p class="text-xs text-slate-400">Laravel, Flask, Docker, AWS</p>
-        </div>
-        <div>
-          <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Ketersediaan</p>
-          <p class="mt-1 text-sm font-semibold text-emerald-400">Siap Magang</p>
-          <p class="text-xs text-slate-400">Software / Cloud / DevOps</p>
         </div>
       </div>
     </div>
@@ -359,6 +363,7 @@
       <h2 class="text-2xl md:text-3xl font-bold text-white tracking-tight mb-10">Pendidikan &amp; Program Pelatihan</h2>
 
       <div class="space-y-4">
+        <!-- Pendidikan -->
         <div class="card rounded-xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
           <div>
             <h3 class="text-base md:text-lg font-bold text-white">S1 Informatika — Universitas Telkom</h3>
@@ -367,14 +372,74 @@
           <span class="text-xs font-semibold text-sky-400">2024 — Sekarang</span>
         </div>
 
-        <div class="card rounded-xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
-          <div>
-            <h3 class="text-base md:text-lg font-bold text-white">Google Career Certificates x Telkom University (GCCxTUNC)</h3>
-            <p class="text-sm text-slate-400">Peserta Terpilih Batch 5 &amp; 6</p>
+        <!-- GCCxTUNC dengan 3 Sertifikat -->
+        <div class="card rounded-xl p-6">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-5">
+            <div>
+              <h3 class="text-base md:text-lg font-bold text-white">Google Career Certificates x Telkom University (GCCxTUNC)</h3>
+              <p class="text-sm text-slate-400">Peserta Terpilih Batch 5 &amp; 6 — 3 Sertifikasi Resmi via Coursera</p>
+            </div>
+            <span class="text-xs font-semibold text-slate-400">2026</span>
           </div>
-          <span class="text-xs font-semibold text-slate-400">2026</span>
+
+          <div class="grid md:grid-cols-3 gap-4">
+            <!-- Cert 1: Google AI -->
+            <div class="cert-card rounded-lg p-4 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-[10px] font-semibold uppercase tracking-wider text-sky-400">Professional Certificate</span>
+                  <span class="text-[10px] text-slate-500">02 Okt 2026</span>
+                </div>
+                <h4 class="text-sm font-bold text-white">Google AI</h4>
+                <p class="mt-1.5 text-xs text-slate-400 leading-relaxed">
+                  8 Kursus mencakup AI Fundamentals, Research, Data Analysis, App Building &amp; Deployment (20+ portofolio artifak AI).
+                </p>
+              </div>
+              <a href="https://coursera.org/verify/professional-cert/DSOBUKMP62HJ" target="_blank" rel="noopener noreferrer"
+                 class="mt-4 inline-flex items-center text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition">
+                Verifikasi Kredensial ↗
+              </a>
+            </div>
+
+            <!-- Cert 2: Google Cybersecurity -->
+            <div class="cert-card rounded-lg p-4 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-[10px] font-semibold uppercase tracking-wider text-indigo-400">Professional Certificate</span>
+                  <span class="text-[10px] text-slate-500">11 Nov 2026</span>
+                </div>
+                <h4 class="text-sm font-bold text-white">Google Cybersecurity</h4>
+                <p class="mt-1.5 text-xs text-slate-400 leading-relaxed">
+                  9 Kursus mencakup Linux, SQL, Python, SIEM, IDS, Network Security, serta deteksi dan mitigasi ancaman.
+                </p>
+              </div>
+              <a href="https://coursera.org/verify/professional-cert/DD8VJZRJ2RRO" target="_blank" rel="noopener noreferrer"
+                 class="mt-4 inline-flex items-center text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition">
+                Verifikasi Kredensial ↗
+              </a>
+            </div>
+
+            <!-- Cert 3: Google Stakeholder Management -->
+            <div class="cert-card rounded-lg p-4 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-[10px] font-semibold uppercase tracking-wider text-emerald-400">Specialization</span>
+                  <span class="text-[10px] text-slate-500">03 Okt 2026</span>
+                </div>
+                <h4 class="text-sm font-bold text-white">Google Stakeholder Management</h4>
+                <p class="mt-1.5 text-xs text-slate-400 leading-relaxed">
+                  3 Kursus mencakup analisis pemangku kepentingan, RACI chart, perencanaan komunikasi, dokumentasi &amp; kepemimpinan.
+                </p>
+              </div>
+              <a href="https://coursera.org/verify/specialization/DL4CW7TUJYKZ" target="_blank" rel="noopener noreferrer"
+                 class="mt-4 inline-flex items-center text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition">
+                Verifikasi Kredensial ↗
+              </a>
+            </div>
+          </div>
         </div>
 
+        <!-- Digitalent -->
         <div class="card rounded-xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
           <div>
             <h3 class="text-base md:text-lg font-bold text-white">Digital Talent Scholarship (Digitalent Komdigi)</h3>
